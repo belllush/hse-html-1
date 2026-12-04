@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Обратная связь</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Обратная связь</h1>
+    <nav aria-label="Основная навигация">
+      <a href="index.html">Главная</a> |
+      <a href="feedback.html" aria-current="page">Обратная связь</a>
+    </nav>
+  </header>
+  <hr>
+
+  <main>
+    <section>
+      <h2>Оставьте отзыв</h2>
+      <p>Это учебная форма. Можно ввести тестовые данные и проверить заполнение полей.</p>
+
+      <form method="post"
+        onsubmit="event.preventDefault(); document.getElementById('status').textContent = 'Форма заполнена.';"
+        onreset="document.getElementById('status').textContent = '';">
+        <fieldset>
+          <legend>Данные для отзыва</legend>
+          <p>
+            <label for="name">Имя</label><br>
+            <input id="name" name="name" type="text" required>
+          </p>
+          <p>
+            <label for="email">Почта</label><br>
+            <input id="email" name="email" type="email" required>
+          </p>
+          <p>
+            <label for="topic">Тема</label><br>
+            <select id="topic" name="topic" required>
+              <option value="">Выберите тему</option>
+              <optgroup label="О сайте">
+                <option value="home">Главная страница</option>
+                <option value="form">Форма обратной связи</option>
+              </optgroup>
+              <optgroup label="Об учёбе">
+                <option value="study">Веб-программирование</option>
+              </optgroup>
+            </select>
+          </p>
+        </fieldset>
+
+        <fieldset>
+          <legend>Нашли нужную информацию?</legend>
+          <label><input type="radio" name="found" value="yes"> Да</label>
+          <label><input type="radio" name="found" value="no"> Нет</label>
+        </fieldset>
+
+        <p>
+          <label for="message">Сообщение</label><br>
+          <textarea id="message" name="message" rows="4" cols="35" required></textarea>
+        </p>
+        <p><label><input type="checkbox" name="reply"> Можно ответить на указанный адрес</label></p>
+        <button type="submit">Проверить форму</button>
+        <button type="reset">Очистить</button>
+        <p id="status" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <hr>
+
+  <footer>
+    <p><small>Домашнее задание № 1 по веб-программированию</small></p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Я — студент ВШЭ</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Я — студент ВШЭ</h1>
+    <nav aria-label="Основная навигация">
+      <a href="index.html" aria-current="page">Главная</a> |
+      <a href="feedback.html">Обратная связь</a>
+    </nav>
+  </header>
+  <hr>
+
+  <main>
+    <article>
+      <section>
+        <h2>Об учёбе</h2>
+        <p>Я учусь в ВШЭ. Сейчас на курсе <em>«Веб-программирование»</em> мы разбираем,
+          как устроены сайты. В этом задании я делаю <strong>две страницы</strong>
+          и связываю их обычными ссылками.</p>
+
+        <figure>
+          <img src="campus.jpg" width="480" height="320" alt="Корпус ВШЭ за деревьями Покровского бульвара">
+          <figcaption>Корпус ВШЭ на Покровском бульваре.
+            Фото <a href="https://commons.wikimedia.org/wiki/File:Комплекс_зданий_НИУ_ВШЭ_на_Покровском_бульваре.jpg">ANTON B</a>,
+            <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.
+          </figcaption>
+        </figure>
+      </section>
+
+      <section>
+        <h2>Что я делаю на курсе</h2>
+        <ul>
+          <li>Смотрю примеры, которые показывает преподаватель.</li>
+          <li>Пишу разметку и проверяю страницу в браузере.</li>
+          <li>Пробую разные поля ввода в HTML-формах.</li>
+        </ul>
+
+        <table>
+          <caption>Пример учебной недели</caption>
+          <thead>
+            <tr><th scope="col">День</th><th scope="col">Задача</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Понедельник</th><td>Посмотреть лекцию по HTML</td></tr>
+            <tr><th scope="row">Среда</th><td>Сделать форму обратной связи</td></tr>
+            <tr><th scope="row">Пятница</th><td>Проверить ссылки и опубликовать сайт</td></tr>
+          </tbody>
+        </table>
+      </section>
+    </article>
+
+    <aside>
+      <h2>Небольшая заметка</h2>
+      <details>
+        <summary>Зачем нужны подписи к полям?</summary>
+        <p>Тег <code>&lt;label&gt;</code> связывает подпись с полем. Например, можно нажать
+          на слово <mark>«Имя»</mark>, чтобы поставить курсор в поле.</p>
+      </details>
+    </aside>
+  </main>
+  <hr>
+
+  <footer>
+    <p><small>Домашнее задание № 1 по веб-программированию</small></p>
+  </footer>
+</body>
+</html>
